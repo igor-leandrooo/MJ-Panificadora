@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>MJ Panificadora</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f2f2f2;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #9c5a1a, #e0a04e);
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 46px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: 4px;
+    }
+
+    .slogan {
+      margin-top: 14px;
+      font-size: 19px;
+      color: #fff;
+    }
+
+    nav {
+      background: #1f1f1f;
+      display: flex;
+      justify-content: center;
+      gap: 35px;
+      padding: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    nav a:hover {
+      color: #e0a04e;
+    }
+
+    .hero {
+      background: url("imagens/pao.jpg") center/cover no-repeat;
+      height: 340px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero div {
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      padding: 30px 45px;
+      border-radius: 14px;
+      font-size: 28px;
+      font-weight: bold;
+      text-align: center;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 60px auto;
+      background: #fff;
+      padding: 60px;
+      border-radius: 16px;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+    }
+
+    section { margin-bottom: 70px; }
+
+    h2 {
+      font-size: 32px;
+      color: #9c5a1a;
+      margin-bottom: 18px;
+      border-left: 7px solid #9c5a1a;
+      padding-left: 14px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .beneficios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .beneficio {
+      background: linear-gradient(180deg, #fff7ec, #ffe3c2);
+      padding: 30px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+
+    .produto {
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .produto:hover {
+      transform: translateY(-10px);
+    }
+
+    .produto img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .produto div {
+      padding: 22px;
+      background: #faf6f2;
+    }
+
+    .produto h3 {
+      color: #9c5a1a;
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .cta {
+      background: linear-gradient(90deg, #25D366, #1da851);
+      color: #fff;
+      padding: 50px;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: #fff;
+      border: none;
+      padding: 0;
+      font-size: 34px;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 18px 45px;
+      background: #fff;
+      color: #1da851;
+      font-weight: bold;
+      border-radius: 40px;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+    footer {
+      background: #1f1f1f;
+      color: #fff;
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+    }
+
+    footer span {
+      color: #e0a04e;
+      font-weight: bold;
+    }
+
+    .owner {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 600px) {
+      .logo { font-size: 32px; }
+      .hero div { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">MJ PANIFICADORA</div>
+  <div class="slogan">Sabor que cabe no seu bolso</div>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#beneficios">Diferenciais</a>
+  <a href="#produtos">Produtos</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<div class="hero">
+  <div>Pães quentinhos todos os dias • Bolos irresistíveis</div>
+</div>
+
+<main>
+
+  <section id="sobre">
+    <h2>Quem somos</h2>
+    <p>
+      A <strong>MJ Panificadora</strong> oferece produtos artesanais feitos com carinho,
+      tradição familiar e alto padrão de qualidade. Um lugar onde sabor e confiança
+      caminham juntos.
+    </p>
+  </section>
+
+  <section id="beneficios">
+    <h2>Por que escolher a MJ?</h2>
+    <div class="beneficios">
+      <div class="beneficio">🍞 Pães sempre frescos</div>
+      <div class="beneficio">🎂 Bolos caseiros irresistíveis</div>
+      <div class="beneficio">⭐ Atendimento de confiança</div>
+      <div class="beneficio">🔥 Qualidade todos os dias</div>
+    </div>
+  </section>
+
+  <section id="produtos">
+    <h2>Nossos destaques</h2>
+
+    <div class="produtos">
+      <div class="produto">
+        <img src="imagens/pao.jpeg" alt="Pães artesanais">
+        <div>
+          <h3>Pães Artesanais</h3>
+          <p>Produção diária com sabor e maciez incomparáveis.</p>
+        </div>
+      </div>
+
+      <div class="produto">
+        <img src="imagens/bolo.jpeg" alt="Bolos caseiros">
+        <div>
+          <h3>Bolos e Cucas</h3>
+          <p>Receitas tradicionais com sabor de casa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contato">
+    <h2>Peça agora mesmo</h2>
+    <p>Atendimento rápido e produtos de alta qualidade</p>
+    <a href="https://wa.me/5547992439082" target="_blank">Chamar no WhatsApp</a>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2025 <span>MJ Panificadora</span> • Todos os direitos reservados</p>
+  <div class="owner">Site desenvolvido por Zigo</div>
+</footer>
+
+</body>
+</html>
